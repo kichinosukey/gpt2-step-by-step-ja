@@ -1,0 +1,17 @@
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local notebook/runtime artifacts
+logs/
+.env
+.envrc
+
+# Model/cache outputs should stay outside the repository.
+models/
+cache/
+*.pt
+*.pth
+*.safetensors
