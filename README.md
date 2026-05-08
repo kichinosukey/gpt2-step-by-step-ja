@@ -1,4 +1,4 @@
-# GPT-2 Sample: tokenizer から forward 計算まで手で追う教材
+# gpt2-step-by-step-ja
 
 GPT の基礎を「短時間で手触り感を持って理解する」ための日本語 notebook 集です。
 
